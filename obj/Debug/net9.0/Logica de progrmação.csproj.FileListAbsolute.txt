@@ -1,0 +1,14 @@
+C:\Users\55562188899\Desktop\Logica de progrmação\bin\Debug\net9.0\Logica de progrmação.exe
+C:\Users\55562188899\Desktop\Logica de progrmação\bin\Debug\net9.0\Logica de progrmação.deps.json
+C:\Users\55562188899\Desktop\Logica de progrmação\bin\Debug\net9.0\Logica de progrmação.runtimeconfig.json
+C:\Users\55562188899\Desktop\Logica de progrmação\bin\Debug\net9.0\Logica de progrmação.dll
+C:\Users\55562188899\Desktop\Logica de progrmação\bin\Debug\net9.0\Logica de progrmação.pdb
+C:\Users\55562188899\Desktop\Logica de progrmação\obj\Debug\net9.0\Logica de progrmação.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\55562188899\Desktop\Logica de progrmação\obj\Debug\net9.0\Logica de progrmação.AssemblyInfoInputs.cache
+C:\Users\55562188899\Desktop\Logica de progrmação\obj\Debug\net9.0\Logica de progrmação.AssemblyInfo.cs
+C:\Users\55562188899\Desktop\Logica de progrmação\obj\Debug\net9.0\Logica de progrmação.csproj.CoreCompileInputs.cache
+C:\Users\55562188899\Desktop\Logica de progrmação\obj\Debug\net9.0\Logica de progrmação.dll
+C:\Users\55562188899\Desktop\Logica de progrmação\obj\Debug\net9.0\refint\Logica de progrmação.dll
+C:\Users\55562188899\Desktop\Logica de progrmação\obj\Debug\net9.0\Logica de progrmação.pdb
+C:\Users\55562188899\Desktop\Logica de progrmação\obj\Debug\net9.0\Logica de progrmação.genruntimeconfig.cache
+C:\Users\55562188899\Desktop\Logica de progrmação\obj\Debug\net9.0\ref\Logica de progrmação.dll
